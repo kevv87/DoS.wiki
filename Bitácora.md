@@ -58,7 +58,87 @@
 
 
 ## Kevin
+* Jueves 11/10/2018
+    *   17:30-24:00 :
+        *  Reunión para definir la lista de features, divirles por criticalidad, plan de iteraciones, plan semanal y         
+        distribución de tareas.
+*  Sábado 13/10/2018:
+    * 10:00 - 22:30 :
+        * Estudio server e implementación.
+* Martes 16/10/2018:
+    * 17:30 - 23:00 :
+        * Investigacion de opciones y librerias para crear server.
+* Miércoles 17/10/2018:
+    * 18:45 - 19:10 : 
+        * Investigación de liberty.
+* Lunes 22/10/2018:
+    * 20:00 - 24:00 :
+        * Reunión con distintas fuentes para mejorar uso de server.
+* Martes 23/10/2018:
+    * 8:30 - 12:00 :
+        * Trabajo con integrantes de otro equipo para poder montar server.
+* Miércoles 24/10/2018:
+    * 21:00 - 0:00 : 
+        * Trabajo en server.
+* Jueves 25/10/2018:
+    * 20:00 - 24:00 :
+        * Continuacion de implementacion de sorts, unificacion con parte gráfica.
+* Viernes 26/10/2018:
+    * 0:00-24:00 :
+        * Reunion para terminar el proyecto con el equipo de trabajo y apoyo mutuo con tareas pendientes.
+        * Continuar server.
+* Sábado 27/10/2018:
+    * 11:30 - 19:00 :
+        * Construcción de control para juego.
+    * 19:00 - 0:00 :
+        * Debuggeo fulminante de arbol binario con Sebastian.
+        * Creación de función para graficar enemigos segun el acomodo en el arbol bianrio.
+* Domingo 28/10/2018:
+    * 0:00 - 23:59 :
+        * Correción de problemas con graficación de sorts y árboles.
+        * Unificación de ramas de git, solucion de conflictos, terminar detalles de interfaz. 
 ## Fabián
+* Jueves 11/10/2018
+    *   17:30-24:00 :
+        *  Reunión para definir la lista de features, divirles por criticalidad, plan de iteraciones, plan semanal y         
+        distribución de tareas.
+*  Sábado 13/10/2018:
+    * 10:00 - 22:30 :
+        * Creación de diagrama de clases.
+        * Creación de método para colisión de elementos.
+* Martes 16/10/2018:
+    * 17:30 - 23:00 :
+        * Creación de clases de elementos en el 
+* Miércoles 17/10/2018:
+    * 18:45 - 19:10 : 
+        * Investigación de implementación de algoritmos de ordenamiento.
+* Lunes 22/10/2018:
+    * 20:00 - 24:00 :
+        * Análisis de selection sort.
+* Martes 23/10/2018:
+    * 8:30 - 12:00 :
+        * Análisis de quicksort.
+* Miércoles 24/10/2018:
+    * 21:00 - 0:00 : 
+        * Análisis de insertion sort.
+        * Implementación de los sorts en la lógica de los enemigos.
+* Jueves 25/10/2018:
+    * 20:00 - 24:00 :
+        * Continuacion de implementacion de sorts, unificacion con parte gráfica.
+* Viernes 26/10/2018:
+    * 0:00-24:00 :
+        * Reunion para terminar el proyecto con el equipo de trabajo y apoyo mutuo con tareas pendientes.
+        * Creación del árbol binario.
+* Sábado 27/10/2018:
+    * 11:30 - 19:00 :
+        * Construcción de control para juego con Kevin.
+    * 19:00 - 0:00 :
+        * Debuggeo fulminante de arbol binario con Sebastian.
+        * Creación de función para graficar enemigos segun el acomodo en el arbol bianrio.
+* Domingo 28/10/2018:
+    * 0:00 - 23:59 :
+        * Correción de problemas con graficación de sorts y árboles.
+        * Unificación de ramas de git, solucion de conflictos, terminar detalles de interfaz. 
 ## Sebastián
 * Jueves 11/10/2018
     *   17:30-24:00 :
