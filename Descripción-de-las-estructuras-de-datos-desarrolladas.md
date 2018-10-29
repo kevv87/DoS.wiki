@@ -1,1 +1,2 @@
-...
+...Arbol Binario: Para este proyecto de programación, se implementa un árbol binario en la cuarta iteración del algoritmo de ordenamiento con el fin de facilitar el proceso de acomodo visual mediante familias. Para su generación de recorre la lista de dragones de manera iterativa encontrando el nodo con padre null, y posteriormente almacenando los hijos de este en una cola con el fin de analizar utilizando el mismo algoritmo iterativo la lista, hasta armar el árbol binario. Este tiene un máximo de dos nodos hijos (dragones) por sub árbol.
+
