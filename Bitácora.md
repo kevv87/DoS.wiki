@@ -1,3 +1,62 @@
+##Bitácora Grupal
+
+* Miércoles 29/09/2018
+    *  21:30-00:00 :
+        * Reunión de INTEGRACIÓN (Tomás Malavassi): Creamos la lista de features, división por criticalidad, plan de iteraciones, plan semanal y distribución de tareas.
+
+* Lunes 01/10/2018
+    *  21:30-00:00 :
+        * Reunión: Creamos la lista de features, división por criticalidad, plan de iteraciones, plan semanal y distribución de tareas.
+
+* Martes 02/10/2018 :  
+    *  21:30-22:30 :
+        * Reunión: Reunion para definir objetos base (Dragon, DragonHorde)
+
+* Miércoles 03/10/2018:
+    * 22:00 - 23:59:
+        * Reunión semanal para la distribución de más tareas y la explicación del código hasta la fecha.
+
+* Lunes 08/10/2018:
+    * 22:30 - 23:00: 
+        * Reunión grupal para apoyarnos con tareas rezagadas y la explicación del código hasta la fecha.
+
+* Martes 09/10/2018:
+     * 14:30 - 17:00: 
+        * Reunión grupal para avanzar finalizar la primer iteración y redistribuirnos la segunda iteración.
+
+* Miércoles 10/10/2018:
+    * 20:00 - 22:59:
+        * Diseño de caja (para Hardware)
+
+* Lunes 15/10/2018:
+    * 21:00 - 23:59:
+        * Reunión grupal para avanzar tareas juntos.
+
+* Martes 16/10/2018:
+    * 21:00 - 23:59:
+        * Reunión grupal para revisar segunda iteración y resignar tareas para la tercer iteración.
+
+* Miércoles 24/10/2018:
+    * 21:00 - 23:55:
+        * Reunión grupal para avanzar en la programación juntos. Avance en tercer iteración.
+
+* Jueves 25/10/2018:
+    * 21:00 - 23:55:
+        * Reunión grupal para avanzar en la programación juntos. Acomodo visual y lógica unidos.
+
+* Viernes 26/10/2018:
+    * 06:00 - 23:51:
+        * Reunión grupal para avanzar en la programación juntos. Avance en documentación. Diseño de control.
+
+* Sábado 27/10/2018:
+    * 6:00 - 23:01:
+        * Reunión grupal para avanzar en la programación juntos. Avances grandes en la unificación del juego, la interfaz y el server. Prácticamente acabado.
+
+* Domingo 27/10/2018:
+    * 6:00 - 23:01:
+        * Detalles finales. Merge de todas las partes del proyecto.
+
+
 ## Kevin
 ## Fabián
 ## Sebastián
